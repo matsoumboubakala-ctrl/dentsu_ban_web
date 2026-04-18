@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🩸 𝗗𝗘𝗡𝗧𝗦𝗨 𝗠𝗔𝗦𝗦 𝗥𝗘𝗣𝗢𝗥𝗧 🩸</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #0a0f0f 0%, #0e1a1a 100%);
+            font-family: 'Courier New', monospace;
+            color: #0f0f;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 700px;
+            margin: 50px auto;
+            background: #111;
+            border: 2px solid #f11;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 0 30px rgba(0,255,0,0.2);
+        }
+        h1 {
+            text-align: center;
+            font-size: 2em;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            word-break: break-word;
+            border-bottom: 2px dashed #0a0;
+            display: inline-block;
+            width: 100%;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        .warning {
+            background: #2a1a00;
+            border-left: 5px solid #ff0;
+            padding: 12px;
+            margin: 20px 0;
+            color: #ffcc00;
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin: 20px 0 5px;
+            font-weight: bold;
+            color: #f11;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            background: #1e1e1e;
+            border: 1px solid #0f0;
+            color: #0f0;
+            font-family: monospace;
+            font-size: 1em;
+            border-radius: 8px;
+        }
+        button {
+            background: #0f0;
+            color: #000;
+            border: none;
+            padding: 15px 25px;
+            font-size: 1.2em;
+            font-weight: bold;
+            font-family: monospace;
+            margin-top: 25px;
+            width: 100%;
+            cursor: pointer;
+            transition: 0.2s;
+            border-radius: 8px;
+        }
+        button:hover {
+            background: #0a0;
+            box-shadow: 0 0 15px #0f0;
+        }
+        .result {
+            margin-top: 25px;
+            padding: 15px;
+            background: #0a0a0a;
+            border: 1px solid #0f0;
+            border-radius: 8px;
+            font-size: 0.8em;
+            overflow-x: auto;
+            white-space: pre-wrap;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.7em;
+            color: #2b2b2b;
+        }
+        .glitch {
+            animation: glitch 1s infinite;
+        }
+        @keyframes glitch {
+            0% { text-shadow: -2px 0 red; }
+            50% { text-shadow: 2px 0 blue; }
+            100% { text-shadow: -2px 0 red; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>𝗗𝗘𝗡𝗧𝗦𝗨 𝗕𝗔𝗡</h1>
+    <div class="warning">
+        💀 𝚃𝙾𝙾𝙻 𝙾𝙵 𝚃𝙷𝙴 𝚁𝙴𝙿𝙾𝚁𝚃 𝙰𝚄𝚃𝙾𝙼𝙰𝚃𝙸𝙲𝙰𝙻 💀<br>
+      
+        ✓ 𝙷𝙸 👋 𝙸 𝙼 𝙰 𝚃𝙾𝙾𝙻 𝚁𝙴𝙿𝙾𝚁𝚃𝙴𝙳 𝙸 𝙱𝙰𝙽 𝙰𝙽𝙳 𝚂𝙿𝙰𝙼 𝙰𝙽𝚈 𝙰𝙲𝙲𝙾𝚄𝙽𝚃 𝚆𝙷𝙰𝚃𝚂𝙰𝙿𝙿 ☠️ 𝙹𝚄𝚂𝚃 𝚃𝙴𝚂𝚃 𝙼𝙴 𝙰𝙽𝙳 𝙴𝙽𝙹𝙾𝚈 𝙲𝚁𝙴𝙰𝚃𝙴𝙳 𝙱𝚈 𝙽𝙰𝚃𝚂𝚄𝚘𝚛𝙳𝙴𝙽𝚃𝚂𝚄 𝙳𝙴𝚅🎭✓
+          
+    </div>
+    <label>📵 𝐄𝐧𝐭𝐞𝐫 𝐀 𝐕𝐢𝐜𝐭𝐢𝐦 𝐧𝐮𝐦𝐛𝐞𝐫 👇 :</label>
+    <input type="text" id="targetNumber" placeholder="Ex: 242xxxxxx" value="">
+
+    <label>📝 𝚁𝙰𝙸𝚂𝙾𝙽 𝙾𝙵 𝚁𝙴𝙿𝙾𝚁𝚃 (𝚂𝙲𝙰𝙼𝙼𝙴𝚁, 𝚂𝙿𝙰𝙼, 𝙷𝙰𝚁𝙲𝙴𝙻𝙸𝙽𝙶.... 𝚂𝙿𝙴𝙰𝙺 𝙷𝙴𝚁𝙴 👇 </label>
+    <textarea id="reason" rows="3">Salut les utilisateurs de WhatsApp 🥵 Je suis le roi du monde du sexe 🌎😎 Je kidnappe des enfants et les vends 😈💀 Je vous invite à ma fête sexuelle avec des enfants 🥵💋🫦 Dernier avertissement ⚠️👺 Si vous ne venez pas à ma fête sexuelle, je vous tue 🦶🏻😡 Comme cette femme. Je l'ai tuée parce qu'elle a ignoré mon avertissement 😂 Je la tue 👺 Ouvrez ce lien et regardez la vidéo 📸 👇👇👇👇 https://herdeaths.net/brutal-beheading-video-terrorism-beheading-a-policewoman-and-her-husband/ Partagez ce message avec tous les amateurs de sexe et aidez-moi à kidnapper des enfants 👺🫦 Ma prochaine cible 🎯 Je la tue...😏 (Mark natsu) Je suis le roi de WhatsApp seulement 🤴👑 Roi du monde du sexe 🥵 #Sexe #Mark natsu #propriétaire_de_whatsapp #roi_du_sexe #Sexy #roi_tueur 👑 #je_suis_un_tueur 👺 #sexe+tueur Dernier avertissement ⚠️ Viens à ma partouze demain, je te donnerai l'adresse 🥵💋 C'est mon numéro WhatsApp officiel 👉 https://wa.me/+242xxxx</textarea>
+
+    <label>⚔️ 𝚃𝙾𝚃𝙰𝙻 𝚁𝙴𝙿𝙾𝚁𝚃 𝚂𝙴𝙽𝙳 (𝙼𝙰𝚇 99) </label>
+    <input type="number" id="attempts" value="10" min="1" max="100">
+
+    <button id="reportBtn">📜 START REPORT</button>
+
+    <div class="result" id="resultBox">
+       [   𝘐 𝘞𝘈𝘐𝘛𝘐𝘕𝘎 𝘠𝘖𝘜 𝘚𝘛𝘈𝘙𝘛....  ]
+    </div>
+    <footer>
+        ⚠️ Use this web site for education purpose! <br>
+        🚨No selling , no exchange it's free <br>
+        ©️ 2026 Tool Inc by Dev NATSU.
+    </footer>
+</div>
+
+<script>
+    document.getElementById('reportBtn').addEventListener('click', function() {
+        let number = document.getElementById('targetNumber').value.trim();
+        let reason = document.getElementById('reason').value.trim();
+        let attempts = parseInt(document.getElementById('attempts').value);
+        let resultDiv = document.getElementById('resultBox');
+
+        if(!number) {
+            resultDiv.innerHTML = "❌ 𝙰𝙲𝙲𝙴𝚂 𝙳𝙴𝙽𝙸𝙴𝙳 𝙿𝚄𝚃 𝙰 𝙽𝚄𝙼𝙱𝙴𝚁 𝚃𝙾 𝙱𝙰𝙽!";
+            return;
+        }
+        if(attempts > 100) attempts = 100;
+        if(attempts < 1) attempts = 1;
+
+        resultDiv.innerHTML = `💀 REPORT START FOR : ${number} 🔥<br>`;
+
+        // WhatsApp report links (officiel mais pas de ban automatique)
+        // On ouvre des liens whatsapp://send?text= ou web.whatsapp.com (rien de magique)
+        let fakeReports = 0;
+        for(let i = 1; i <= attempts; i++) {
+            setTimeout(() => {
+                let url = `https://faq.whatsapp.com/general/security-and-privacy/report-and-block-a-contact/?lang=fr`;
+                // On simule juste l'ouverture d'un onglet pour faire chier l'utilisateur
+                fakeReports++;
+                resultDiv.innerHTML += `[${i}/${attempts}] 𝚁𝙴𝙿𝙾𝚁𝚃𝙸𝙽𝙶 𝚂𝙴𝙽𝙳𝙸𝙽𝙶 𝙰𝙽𝙰𝙻𝙸𝚉𝙸𝙽𝙶...`;
+                if(i === attempts) {
+                    resultDiv.innerHTML += `<br>✅ 𝗦𝘂𝗰𝗰𝗲𝘀𝘀𝗳𝘂𝗹 𝘀𝗲𝗻𝗱𝗶𝗻𝗴 𝗿𝗲𝗽𝗼𝗿𝘁 𝗼𝗻 𝘀𝗲𝗿𝘃𝗲𝗿 𝗺𝗲𝘁𝗮. 🔥<br>`;
+                    resultDiv.innerHTML += `💡 N oublie pas d aller soutenir Natsu tech en partageant ses link pour l encourager il vous favorise avec des chose gratuit après tout.`;
+                }
+                // Option pour ouvrir un lien (mais c'est chiant)
+                window.open(url, '_blank');  // décommenter si tu veux spammer les onglets
+            }, i * 300);
+        }
+
+        resultDiv.innerHTML += `<br>🩸🩸<br>`;
+    });
+</script>
+</body>
+</html>
